@@ -48,10 +48,6 @@ export const LoginPage = () => {
     }
   };
 
-  const fillDemo = (demoId, demoPass) => {
-    setIdentifier(demoId);
-    setPassword(demoPass);
-  };
 
   return (
     <div className="container app-workspace page-container" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
@@ -120,42 +116,7 @@ export const LoginPage = () => {
         </form>
 
         {/* Demo Accounts Quick-Fill Section */}
-        <div style={{ marginTop: '28px', paddingTop: '20px', borderTop: '1px solid var(--border-subtle)' }}>
-          <div style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--text-muted)', marginBottom: '10px', letterSpacing: '0.04em' }}>
-            Demo Accounts (1-Tap Auto-Fill)
-          </div>
-
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-            <button
-              type="button"
-              onClick={() => fillDemo('+919876543210', 'Password123!')}
-              className="btn btn-secondary btn-sm"
-              style={{ justifyContent: 'space-between', width: '100%', padding: '9px 14px', borderRadius: '12px' }}
-            >
-              <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>🛒 Customer: Kiran (+919876543210)</span>
-              <span className="badge badge-success" style={{ fontSize: '0.65rem' }}>Auto-Fill</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fillDemo('+919999911111', 'Password123!')}
-              className="btn btn-secondary btn-sm"
-              style={{ justifyContent: 'space-between', width: '100%', padding: '9px 14px', borderRadius: '12px' }}
-            >
-              <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>🛒 Customer: Rohan (+919999911111)</span>
-              <span className="badge badge-success" style={{ fontSize: '0.65rem' }}>Auto-Fill</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fillDemo('+919999944444', 'Password123!')}
-              className="btn btn-secondary btn-sm"
-              style={{ justifyContent: 'space-between', width: '100%', padding: '9px 14px', borderRadius: '12px' }}
-            >
-              <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>🛡️ Admin: Vikram (+919999944444)</span>
-              <span className="badge badge-neutral" style={{ fontSize: '0.65rem' }}>Auto-Fill</span>
-            </button>
-          </div>
+    
         </div>
 
         {/* Register CTA */}
