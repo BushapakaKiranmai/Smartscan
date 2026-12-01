@@ -117,7 +117,7 @@ export const LoginPage = () => {
 
         {/* Demo Accounts Quick-Fill Section */}
     
-        </div>
+      
 
         {/* Register CTA */}
         <div style={{ textAlign: 'center', marginTop: '22px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
