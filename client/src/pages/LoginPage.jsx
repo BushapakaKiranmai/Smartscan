@@ -84,7 +84,7 @@ export const LoginPage = () => {
             <label className="form-label" style={{ fontSize: '0.82rem', fontWeight: 700 }}>Phone Number or Email</label>
             <input
               type="text"
-              placeholder="+919876543210 or email"
+              placeholder="987654321 or email"
               value={identifier}
               onChange={(e) => setIdentifier(e.target.value)}
               className="form-input"
